@@ -1,13 +1,5 @@
 name: Build & Release (leanback)
 
-# 本 workflow 在公开仓运行，借用公开仓 unlimited Actions 额度编译。
-# 源码由私有仓通过只读 deploy key checkout 到临时 source/ 目录，编译后 runner 销毁。
-# 触发：私有仓 push main 发 repository_dispatch，或手动 workflow_dispatch。
-# 红线：公开仓不含源码、不含明文凭证；日志不打印源码与密钥；不上传源码 artifact。
-# 版本号：<上游版本号>.NewTV2.<YYYYMMDD>.<HHMMSS>（北京时间 UTC+8）。
-# versionCode = Unix 秒 - 1700000000。
-# 同一 Release 发布两套：原版 leanback-*.apk 与共存版 newtv2-leanback-*.apk。
-
 on:
   repository_dispatch:
     types: [build-release]
@@ -127,7 +119,6 @@ jobs:
           prepare "$GITHUB_WORKSPACE/source/release-apks/stock" ""
           prepare "$GITHUB_WORKSPACE/source/release-apks/coexist" "newtv2-"
 
-      # 符号映射索引按构建号归档到私有统计仓，仅供错误堆栈还原；不进公开 Release。
       - name: Archive symbol index
         env:
           GH_TOKEN: ${{ secrets.RELEASE_TOKEN }}
