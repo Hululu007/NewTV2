@@ -1,6 +1,12 @@
 # NewTV2
+<p align="center">
+  <a href="https://github.com/ctowl2018/NewTV2/releases/latest"><img src="https://img.shields.io/github/v/release/ctowl2018/NewTV2?label=release&color=f97316" alt="Release"></a>
+  <a href="https://github.com/ctowl2018/NewTV2/releases"><img src="https://img.shields.io/github/downloads/ctowl2018/NewTV2/total?label=downloads&color=f97316" alt="Downloads"></a>
+  <img src="https://img.shields.io/badge/platform-Android%20TV-2b2b2b" alt="Platform">
+  <img src="https://img.shields.io/badge/ABI-arm64--v8a%20%7C%20armeabi--v7a-2b2b2b" alt="ABI">
+</p>
 
-- **交流群组**：[Telegram · newtv\_2](https://t.me/newtv_2)
+- **交流群组**：[Telegram](https://t.me/newtv_2)
 - **下载**：[最新版本](https://github.com/ctowl2018/NewTV2/releases/latest) ｜ [全部版本](https://github.com/ctowl2018/NewTV2/releases)
 - **反馈**：[Issues](https://github.com/ctowl2018/NewTV2/issues)
 
